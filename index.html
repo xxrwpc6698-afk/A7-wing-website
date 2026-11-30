@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff8f8"><title>SOLAF | سولاف</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home"><span class="logo-icon">S</span><span>SOLAF</span></a>
+  <nav><a class="current" href="#home">الرئيسية</a><a href="#library">استكشف</a><a href="#categories">التصنيفات</a><a href="#about">عن سولاف</a></nav>
+  <a class="header-cta" href="#library">ابدأ المشاهدة <b>↗</b></a>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="pill"><i></i> عالم من الحكايات بانتظارك</div>
+    <h1>ليلتك لها<br><span>حكاية أجمل.</span></h1>
+    <p>اكتشف عالماً من الأفلام والقصص المختارة. تجربة سينمائية أنيقة، بسيطة، ومصممة على مزاجك.</p>
+    <div class="hero-buttons"><a class="button primary" href="#library">استكشف المكتبة <span>←</span></a><a class="button secondary" href="#categories">تصفّح التصنيفات</a></div>
+    <div class="trust"><span class="avatars"><i>س</i><i>✦</i><i>♥</i></span><span>مساحتك الهادئة لعشّاق السينما</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="glow"></div><div class="poster poster-back"><small>قصة جديدة</small><b>BEYOND<br>THE ROSE</b></div>
+    <div class="poster poster-front"><div class="poster-orb"></div><span class="poster-label">اختيار سولاف</span><strong>حكاية<br>منتصف الليل</strong><small>كل مشهد يحمل إحساساً</small></div>
+    <div class="floating-note"><span>✦</span><div><b>اختيارات مميزة</b><small>لكل مزاج حكاية</small></div></div>
+  </div>
+</section>
+<section class="stats"><div><b>01</b><span>اكتشف ما تحب</span></div><div><b>02</b><span>اختر حكايتك</span></div><div><b>03</b><span>استمتع بوقتك</span></div></section>
+<section class="section" id="library">
+ <div class="section-heading"><div><span class="kicker">مكتبة سولاف</span><h2>حكايات تستحق وقتك</h2><p>تصفّح اختياراتنا التجريبية واكتشف ما يناسب مزاجك.</p></div>
+ <label class="search"><span>⌕</span><input id="search" placeholder="ابحث عن عنوان أو تصنيف..." autocomplete="off"></label></div>
+ <div class="filters" id="filters"><button class="filter active" data-filter="الكل">الكل</button><button class="filter" data-filter="أكشن">أكشن</button><button class="filter" data-filter="دراما">دراما</button><button class="filter" data-filter="خيال">خيال</button><button class="filter" data-filter="وثائقي">وثائقي</button></div>
+ <div class="cards" id="cards"></div>
+</section>
+<section class="banner" id="categories"><div><span class="kicker">قريباً في SOLAF</span><h2>مسلسلاتك المفضلة،<br>في مكان واحد.</h2><p>صفحات للمواسم والحلقات، متابعة المشاهدة، وقوائمك الخاصة.</p><a class="button light" href="#about">اكتشف التجربة <span>←</span></a></div><div class="banner-art"><span>SO</span><b>حكايات<br>لا تنتهي</b><i>✦</i></div></section>
+<section class="about" id="about"><div class="about-icon">S</div><div><span class="kicker">مرحباً بك في SOLAF</span><h2>السينما، أقرب إلى مزاجك.</h2><p>سولاف واجهة سينمائية عربية تجمع الاكتشاف والتصفح في تجربة مريحة. ستُضاف الأعمال ومصادر التشغيل المرخّصة عند تجهيز المكتبة.</p></div></section>
+</main>
+<footer><a class="logo" href="#home"><span class="logo-icon">S</span><span>SOLAF</span></a><span>© 2026 SOLAF · عالمك، حكايتك.</span></footer>
+<div class="modal" id="modal"><div class="modal-box"><button class="close" id="close">×</button><div class="video-placeholder"><div class="play">▶</div><b id="modalTitle">عنوان العمل</b><small>سيظهر مشغل الفيديو هنا عند إضافة مصدر مرخّص.</small></div><div class="modal-body"><h3 id="modalHeading"></h3><p id="modalDesc"></p><div class="quality"><label for="quality">جودة العرض</label><select id="quality"><option>تلقائية</option><option>360p</option><option>480p</option><option>720p</option><option>1080p</option><option>4K</option></select><small>الجودات المتاحة تعتمد على مصدر الفيديو.</small></div></div></div></div>
+<script src="/app.js"></script>
+</body></html>
